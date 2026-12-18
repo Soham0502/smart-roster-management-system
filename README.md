@@ -6,7 +6,7 @@ A deterministic, browser-based monthly rostering, constraint validation, and pos
 
 ## Live Demo & Login Info
 
-- **Live Demo:** `[Add deployed Vercel URL here]`
+- **Live Demo:** https://smart-roster-management-system-one.vercel.app/
 - **Login:** No login or authentication is required — the app opens on an overview landing page (`LandingPage`) and loads directly with a pre-seeded 32-employee / 20-brand operational dataset.
 
 ---
